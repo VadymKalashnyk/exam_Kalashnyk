@@ -8,7 +8,7 @@
 }
 
 provider "docker" {}
-
+`
 variable "dockerhub_username" {
   type = string
   default = "kalashnykv"
