@@ -40,7 +40,7 @@ def tax_endpoint():
 
         tax = calculate_tax(amount, category)
         return jsonify({
-            "amount": amount,
+            "amo***unt": amount,
             "category": category,
             "tax": tax,
             "total": round(amount + tax, 2)
@@ -50,4 +50,4 @@ def tax_endpoint():
 
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=8080)
+    app.run(host="0.0.0.0", port=5000)
