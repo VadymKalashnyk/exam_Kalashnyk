@@ -11,6 +11,7 @@ provider "docker" {}
 
 variable "dockerhub_username" {
   type = string
+  default = "kalashnykv"
 }
 
 resource "docker_image" "tax_app_image" {
